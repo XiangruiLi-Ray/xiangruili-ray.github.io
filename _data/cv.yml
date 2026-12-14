@@ -82,6 +82,25 @@ cv:
           - "Evaluated strain-sensing performance by monitoring resistance changes during human joint motion with an electrochemical workstation"
           - "Co-authored a peer-reviewed journal article, contributing to experiments, data collection, and analysis"
 
+    Projects:
+      - name: 3D U-Net for Three-Dimensional Atomic Structure Denoising
+        summary: "PI: Prof. Daniel Schwalbe-Koda · Code: [3DUnet](https://github.com/XiangruiLi-Ray/3DUnet)"
+        start_date: 2025-01
+        end_date: 2025-03
+        highlights:
+          - "Adapted the conventional U-Net architecture to three dimensions and trained it on an atomic density field dataset to elucidate crystalline atomic structures"
+          - "Benchmarked the denoising results across trained models to select the one with the lowest reconstruction error"
+
+      - name: An Automated Pipeline for Copolymer Design
+        summary: "PI: Prof. Daniel Schwalbe-Koda · Code: [autopoly](https://github.com/XiangruiLi-Ray/autopoly)"
+        start_date: 2024-06
+        end_date: 2024-12
+        highlights:
+          - "Developed Autopoly, a package that automates the initial modeling of polymer systems and produces structures ready for downstream simulation"
+          - "Supports multiple polymer types (homopolymer, copolymer, block copolymer, and random copolymer) in different initial phases (gas, condensed, and crystalline)"
+          - "Applied the package in a case study of the crystalline phase of the PVDF-TrFE copolymer for the electrocaloric effect"
+          - "Presented the work as a poster at the APS Global Physics Summit 2025"
+
     Publications:
       - title: Information content is a general-purpose collective variable for enhanced sampling
         authors:

@@ -1,7 +1,7 @@
 repo_description_lines_max: 2
 
 github_repos:
-  - XiangruiLi-Ray/dH-MetaD
+  - digital-synthesis-lab/dH-MetaD
   - XiangruiLi-Ray/enhanced_sampling_examples
   - XiangruiLi-Ray/autopoly
   - XiangruiLi-Ray/3DUnet

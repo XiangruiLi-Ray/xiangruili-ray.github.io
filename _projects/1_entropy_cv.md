@@ -18,5 +18,6 @@ reaction coordinate. This project asks whether a general, information-theoretic 
   metastable states and blind exploration of configuration space.
 - First-author paper in _The Journal of Chemical Physics_, selected as an **Editor's Pick**; oral presentation at the
   2026 MRS Spring Meeting.
+- Code and simulation inputs: [XiangruiLi-Ray/dH-MetaD](https://github.com/XiangruiLi-Ray/dH-MetaD).
 
 {% cite li2026information %}

@@ -6,4 +6,4 @@ repo_description_lines_max: 2
 github_repos:
   - XiangruiLi-Ray/dH-MetaD
   - XiangruiLi-Ray/enhanced_sampling_examples
-  - XiangruiLi-Ray/emc2lmp
+  - XiangruiLi-Ray/3DUnet

@@ -2,11 +2,11 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Research projects, from method development to applications.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
-horizontal: false
+display_categories: [graduate, undergraduate]
+horizontal: true
 ---
 
 <!-- pages/projects.md -->

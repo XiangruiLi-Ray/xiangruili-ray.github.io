@@ -1,9 +1,7 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
+"JCP":
+  url: https://pubs.aip.org/aip/jcp
   color: "#00369f"
 
-"PhysRev":
-  url: https://journals.aps.org/
-
-"Vision":
-  color: "#009f36"
+"Chem. Eng. J.":
+  url: https://www.sciencedirect.com/journal/chemical-engineering-journal
+  color: "#e9711c"

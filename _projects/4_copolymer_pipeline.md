@@ -12,3 +12,4 @@ category: graduate
   crystalline polymer phases.
 - Presented as a poster, _"An Automated Pipeline for Copolymer Design,"_ at the APS Global Physics Summit 2025
   (Anaheim, CA).
+- Code: [XiangruiLi-Ray/autopoly](https://github.com/XiangruiLi-Ray/autopoly).

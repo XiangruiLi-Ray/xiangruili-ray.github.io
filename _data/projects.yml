@@ -17,6 +17,7 @@ graduate:
   - title: Information content as a collective variable for enhanced sampling
     period: Mar 2025 – Apr 2026
     affiliation: "Digital Synthesis Lab, UCLA · Advisor: Prof. Daniel Schwalbe-Koda"
+    image: entropy_cv.gif
     highlights:
       - Integrated the information-content (δH) collective variable developed in the group into PySAGES for LAMMPS-based metadynamics.
       - Showed that this per-atom, system-agnostic collective variable drives rare transitions without prior knowledge of the mechanism across conformational change, nucleation, glass formation, and solid-state phase transformations.

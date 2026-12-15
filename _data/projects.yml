@@ -10,6 +10,7 @@ graduate:
   - title: Amorphous materials and interfaces with ML force fields
     period: Apr 2026 – present
     affiliation: "Digital Synthesis Lab, UCLA · Advisor: Prof. Daniel Schwalbe-Koda"
+    image: amorphous_irox.png
     highlights:
       - Fine-tuning universal machine-learning force fields on DFT datasets through active learning to model amorphous structures.
       - Started with bulk and slab amorphous iridium oxide, validated by radial distribution functions, simulated electron PDFs, and XRD.
@@ -26,6 +27,7 @@ graduate:
   - title: 3D U-Net for atomic structure denoising
     period: Jan 2025 – Mar 2025
     affiliation: "Digital Synthesis Lab, UCLA · Advisor: Prof. Daniel Schwalbe-Koda"
+    image: unet3d.png
     highlights:
       - Extended the U-Net architecture to 3D and trained it on atomic density fields to denoise volumetric images of crystal structures.
       - Benchmarked models by reconstruction error and recovered common crystalline lattices, showing promise for denoising atomic electron tomography data.

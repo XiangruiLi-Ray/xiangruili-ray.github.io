@@ -19,12 +19,12 @@ nav_order: 3
 </div>
 <div class="text-muted small mb-2">{{ project.affiliation }}</div>
 {% if project.image %}
-<div class="row">
-<div class="col-md-3 mb-2">
-<img src="{{ '/assets/img/projects/' | append: project.image | relative_url }}" alt="{{ project.title }}" class="img-fluid rounded" loading="lazy">
+<div class="d-flex align-items-start">
+<div style="flex: 0 0 160px; width: 160px; height: 130px; margin-right: 1.25rem;">
+<img src="{{ '/assets/img/projects/' | append: project.image | relative_url }}" alt="{{ project.title }}" class="rounded" style="width: 100%; height: 100%; object-fit: contain;" loading="lazy">
 </div>
-<div class="col-md-9">
-<ul>
+<div style="flex: 1 1 auto; min-width: 0;">
+<ul class="mb-0">
 {% for item in project.highlights %}<li>{{ item | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
 {% endfor %}</ul>
 </div>

@@ -29,12 +29,12 @@ latest_posts:
 
 I am a Ph.D. candidate in Materials Science and Engineering at UCLA, advised by
 [Prof. Daniel Schwalbe-Koda](https://samueli.ucla.edu/people/daniel-schwalbe-koda/). I develop enhanced sampling and
-information-theoretic methods to study how materials change phase — nucleation, crystallization, glass formation, and the
-structure of amorphous solids.
+information-theoretic methods to study phase transformations in materials using molecular dynamics simulations. My research
+interests also include machine learning interatomic potentials and generative models for determining the structure of
+amorphous materials.
 
 > **I am looking for research internships** in atomistic simulation, machine learning for materials and chemistry, and
-> scientific computing. Reach me at [xiangruili0307@ucla.edu](mailto:xiangruili0307@ucla.edu), or see my
-> [CV]({{ '/cv/' | relative_url }}).
+> scientific computing.
 
 My recent work shows that **information content** (information entropy) is a general-purpose collective variable for
 enhanced sampling: biasing metadynamics simulations with it drives systems out of metastable states and explores new

@@ -4,6 +4,8 @@ cv:
   email: xiangruili0307@ucla.edu
   website: https://xiangruili-ray.github.io
   social_networks:
+    - network: LinkedIn
+      username: xiangrui-li-2171b63a0
     - network: GitHub
       username: XiangruiLi-Ray
 
@@ -16,8 +18,8 @@ cv:
         start_date: 2023-09
         end_date: present
         highlights:
-          - "Ph.D. candidate, advised by Prof. Daniel Schwalbe-Koda"
-          - "Coursework: Solid-State Physics, Thermodynamics, Dislocations and Strengthening Mechanisms in Solids, Data Mining, Machine Learning for Materials Science"
+          - "Ph.D. Candidate in Materials Science and Engineering · GPA: 3.711/4.0"
+          - "Relevant Coursework: Solid-State Physics, Thermodynamics, Dislocations and Strengthening Mechanisms in Solids, Data Mining, Machine Learning for Materials Science"
 
       - institution: The Chinese University of Hong Kong, Shenzhen
         area: New Energy Science and Engineering
@@ -26,91 +28,50 @@ cv:
         start_date: 2019-09
         end_date: 2023-06
         highlights:
-          - "Dean's List, 2021–2022 academic year"
-          - "Coursework: Principles of Energy Engineering, Electrochemical Energy Conversion, Physical Chemistry, Materials for Energy Application, Green Engineering and Environmental Compliance"
+          - "GPA: 3.727/4.0"
+          - "Honors: Dean's List, 2021–2022 Academic Year"
+          - "Relevant Coursework: Principles of Energy Engineering, Electrochemical Energy Conversion, Physical Chemistry, Materials for Energy Application, Green Engineering and Environmental Compliance"
 
     Experience:
-      - company: "University of California, Los Angeles — PI: Prof. Daniel Schwalbe-Koda"
-        position: "Information-Theoretic Nucleation Theory: Probabilistic Detection of Nuclei and Interfaces"
+      - company: "Digital Synthesis Lab (DSLab), University of California, Los Angeles · Advisor: Prof. Daniel Schwalbe-Koda"
+        position: Ph.D. Candidate
         location: Los Angeles, CA
-        start_date: 2026-06
+        start_date: 2023-09
         end_date: present
         highlights:
-          - "Conducted large-scale molecular dynamics simulations of crystal nucleation on high-performance computing (HPC) clusters"
-          - "Developing a probabilistic, information-theoretic formalism that unifies nucleus identification and interface characterization, with the goal of extending nucleation theory"
+          - "**Nucleation theory:** Developing a continuous nucleation framework that couples potential energy with information entropy as the order parameter to move beyond the sharp-interface capillarity approximation of classical nucleation theory, resolving nuclei and their diffuse interfaces in large-scale MD simulations of crystal nucleation on HPC clusters"
+          - "**Enhanced sampling:** Integrated the information-content (δH) collective variable developed in the group into PySAGES for LAMMPS-based metadynamics; showed that this per-atom, system-agnostic collective variable drives rare transitions without prior knowledge of the mechanism across conformational change, nucleation, glass formation, and solid-state phase transformations"
+          - "**Amorphous materials and interfaces:** Fine-tuning universal machine-learning force fields on DFT datasets through active learning to model amorphous structures, starting with bulk and slab amorphous iridium oxide validated by radial distribution functions, simulated electron PDFs, and XRD; extending the approach to amorphous–vacuum surfaces and contacts between dissimilar amorphous materials"
+          - "**Atomic structure denoising:** Extended the U-Net architecture to 3D and trained it on atomic density fields to denoise volumetric images of crystal structures; benchmarked models by reconstruction error and recovered common crystalline lattices, showing promise for denoising atomic electron tomography data"
+          - "**Automated polymer modeling:** Developed [Autopoly](https://github.com/XiangruiLi-Ray/autopoly), a Python package that integrates existing molecular-modeling tools to build simulation-ready homopolymers and random and block copolymers from SMILES strings in gas, condensed, and crystalline phases; applied it to crystalline PVDF-TrFE to study its electrocaloric response under electric fields (APS 2025 poster)"
 
-      - company: "University of California, Los Angeles — PI: Prof. Daniel Schwalbe-Koda"
-        position: "Amorphous Iridium Oxide Structure Elucidation with a Universal Machine Learning Force Field"
-        location: Los Angeles, CA
-        start_date: 2026-04
-        end_date: 2026-06
-        highlights:
-          - "Modeled bulk and slab amorphous iridium oxide structures using a universal machine learning potential"
-          - "Fine-tuned the universal machine learning potential on a dataset of DFT-calculated energies and forces"
-          - "Characterized the simulated structures using radial distribution functions, simulated electron pair distribution functions, and X-ray diffraction patterns"
-          - "Developed a simulation protocol that generates physically reasonable amorphous slab models with machine learning potentials"
-
-      - company: "University of California, Los Angeles — PI: Prof. Daniel Schwalbe-Koda"
-        position: "Information Entropy as a Collective Variable for Enhanced Sampling"
-        location: Los Angeles, CA
-        start_date: 2025-03
-        end_date: 2026-04
-        highlights:
-          - "Implemented information entropy as a collective variable for metadynamics by coupling the entropy calculation to LAMMPS through PySAGES"
-          - "Validated the method on organic (alanine dipeptide) and inorganic (copper) model systems, demonstrating escape from metastable states and blind exploration of chemical space"
-          - "Wrote a first-author article, published in *The Journal of Chemical Physics* and selected as an Editor's Pick"
-
-      - company: "CUHK-Shenzhen — PI: Dr. Xiaoqing Ming"
-        position: "Strengthened Recyclable Elastomer"
-        location: Shenzhen, China
-        start_date: 2022-08
-        end_date: 2023-05
-        highlights:
-          - "Synthesized poly(MA-co-IBA) elastomers at varying feed ratios and identified an IBA:MA ratio of 2:8 as optimal for Young's modulus and fracture properties"
-          - "Characterized mechanical properties (cyclic stretching, strain-rate dependence), thermal stability (DSC, Tg), and chemical recyclability"
-          - "Analyzed FTIR spectra at successive polymerization stages, showing that cross-linking is largely complete within the first 10 minutes"
-          - "Prepared a written report and delivered an oral presentation summarizing the findings"
-
-      - company: "CUHK-Shenzhen — PI: Prof. Qi Zhang and Dr. Xiaoqing Ming"
-        position: "Anti-Swelling Ionic Conductor Hydrogel"
+      - company: "Advanced Materials Lab, CUHK-Shenzhen · Advisors: Dr. Xiaoqing Ming, Prof. Qi Zhang"
+        position: Undergraduate Research Assistant
         location: Shenzhen, China
         start_date: 2021-12
-        end_date: 2022-06
+        end_date: 2023-05
         highlights:
-          - "Synthesized AA/VBIBr polyampholyte hydrogels at varying monomer ratios to optimize ionic conductivity, swelling resistance, and mechanical performance"
-          - "Characterized swelling behavior, ionic conductivity, thermal stability (Tg), gel content, and mechanical properties (Young's modulus, toughness)"
-          - "Evaluated strain-sensing performance by monitoring resistance changes during human joint motion with an electrochemical workstation"
-          - "Co-authored a peer-reviewed journal article, contributing to experiments, data collection, and analysis"
-
-    Projects:
-      - name: 3D U-Net for Three-Dimensional Atomic Structure Denoising
-        summary: "PI: Prof. Daniel Schwalbe-Koda · Code: [3DUnet](https://github.com/XiangruiLi-Ray/3DUnet)"
-        start_date: 2025-01
-        end_date: 2025-03
-        highlights:
-          - "Adapted the conventional U-Net architecture to three dimensions and trained it on an atomic density field dataset to elucidate crystalline atomic structures"
-          - "Benchmarked the denoising results across trained models to select the one with the lowest reconstruction error"
-
-      - name: An Automated Pipeline for Copolymer Design
-        summary: "PI: Prof. Daniel Schwalbe-Koda · Code: [autopoly](https://github.com/XiangruiLi-Ray/autopoly)"
-        start_date: 2024-06
-        end_date: 2024-12
-        highlights:
-          - "Developed Autopoly, a package that automates the initial modeling of polymer systems and produces structures ready for downstream simulation"
-          - "Supports multiple polymer types (homopolymer, copolymer, block copolymer, and random copolymer) in different initial phases (gas, condensed, and crystalline)"
-          - "Applied the package in a case study of the crystalline phase of the PVDF-TrFE copolymer for the electrocaloric effect"
-          - "Presented the work as a poster at the APS Global Physics Summit 2025"
+          - "**Ionic-conductor hydrogels:** Tuned the AA/VBIBr ratio of polyampholyte hydrogels so that ionic complexation suppresses swelling while preserving conductivity and toughness, enabling underwater strain sensors that track human joint motion"
+          - "**Recyclable elastomers:** Synthesized poly(MA-co-IBA) elastomers across feed ratios, identifying IBA:MA = 2:8 as the best balance of stiffness and fracture resistance while remaining recyclable by dissolution in organic solvents"
+          - "**Characterization:** Measured mechanical properties by tensile, cyclic, and strain-rate tests; thermal properties by DSC and TGA; swelling ratio and gel content; ionic conductivity and strain-sensing response with an electrochemical workstation; and cross-linking progress by FTIR across synthesis stages"
 
     Publications:
+      - title: Continuous nucleation theory from the coupling of information entropy and potential energy
+        authors:
+          - "**Xiangrui Li**"
+          - Daniel Schwalbe-Koda
+        journal: In preparation
+        publisher: In preparation
+
       - title: Information content is a general-purpose collective variable for enhanced sampling
         authors:
           - "**Xiangrui Li**"
           - Daniel Schwalbe-Koda
-        journal: "The Journal of Chemical Physics 165 (16) — Editor's Pick"
+        journal: "The Journal of Chemical Physics 165 (16), 164102 — Editor's Pick"
         date: 2026-10
         doi: 10.1063/5.0355418
         url: https://doi.org/10.1063/5.0355418
-        publisher: "The Journal of Chemical Physics 165 (16), 2026 — Editor's Pick"
+        publisher: "The Journal of Chemical Physics 165 (16), 164102 (2026) — Editor's Pick"
 
       - title: Anti-swelling conductive polyampholyte hydrogels via ionic complexations for underwater motion sensors and dynamic information storage
         authors:
@@ -128,16 +89,27 @@ cv:
         url: https://doi.org/10.1016/j.cej.2023.142439
         publisher: "Chemical Engineering Journal 463, 142439 (2023)"
 
+      - title: Lithium ions batteries electrodes materials, design, outlook and future perspectives
+        authors:
+          - "**Xiangrui Li**"
+        journal: "MATEC Web of Conferences 353, 01022"
+        date: 2021-12
+        doi: 10.1051/matecconf/202135301022
+        url: https://doi.org/10.1051/matecconf/202135301022
+        publisher: "MATEC Web of Conferences 353, 01022 (2021)"
+
     Presentations:
       - bullet: "**Oral** — *Accelerate Sampling of Rare Events with Entropy-Based Collective Variable*. 2026 MRS Spring Meeting & Exhibit, Honolulu, HI (Apr 2026)"
       - bullet: "**Poster** — *An Automated Pipeline for Copolymer Design*. APS Global Physics Summit 2025, Anaheim, CA (Mar 2025)"
 
     Technical Skills:
       - label: Programming
-        details: Python, high-performance computing (HPC)
+        details: Python package development with Git/GitHub; scientific Python libraries
+      - label: Computing
+        details: Linux command line; compiling scientific codes from source; large-scale job submission and scheduling on HPC clusters
       - label: Simulation
-        details: LAMMPS, OpenMM, PLUMED, PySAGES
+        details: LAMMPS for inorganic materials; OpenMM for molecular systems; PLUMED for collective-variable development and enhanced sampling
       - label: Characterization
-        details: TGA, DSC, FTIR, tensile testing, electrochemical workstation
+        details: Hands-on experience with TGA, DSC, FTIR, tensile testing, and electrochemical workstations
       - label: Visualization
-        details: OVITO, Adobe Illustrator
+        details: OVITO for structural analysis of simulations; Adobe Illustrator for figures and posters

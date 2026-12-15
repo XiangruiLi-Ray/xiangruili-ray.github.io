@@ -1,54 +1,51 @@
 graduate:
-  - title: Information-theoretic nucleation theory
+  - title: Continuous nucleation theory
     period: Jun 2026 – present
-    affiliation: "UCLA · PI: Prof. Daniel Schwalbe-Koda"
+    affiliation: "Digital Synthesis Lab, UCLA · Advisor: Prof. Daniel Schwalbe-Koda"
     highlights:
-      - Running large-scale molecular dynamics simulations of crystal nucleation on high-performance computing (HPC) clusters.
-      - Developing a probabilistic, information-theoretic formalism that unifies nucleus identification and interface characterization, with the goal of extending nucleation theory.
-  - title: Amorphous iridium oxide with a universal ML force field
-    period: Apr 2026 – Jun 2026
-    affiliation: "UCLA · PI: Prof. Daniel Schwalbe-Koda"
+      - Developing a continuous nucleation framework that couples potential energy with information entropy as the order parameter, moving beyond the sharp-interface capillarity approximation of classical nucleation theory.
+      - Resolving nuclei and their diffuse interfaces in large-scale MD simulations of crystal nucleation on HPC clusters.
+      - "Manuscript in preparation: _Continuous nucleation theory from the coupling of information entropy and potential energy_."
+  - title: Amorphous materials and interfaces with ML force fields
+    period: Apr 2026 – present
+    affiliation: "Digital Synthesis Lab, UCLA · Advisor: Prof. Daniel Schwalbe-Koda"
     highlights:
-      - Modeled bulk and slab amorphous iridium oxide structures with a universal machine-learning interatomic potential.
-      - Fine-tuned the potential on a dataset of DFT-calculated energies and forces.
-      - Characterized the simulated structures with radial distribution functions, simulated electron pair distribution functions, and X-ray diffraction patterns.
-      - Developed a simulation protocol that produces physically reasonable amorphous slab models with machine-learning potentials.
-  - title: Information entropy as a collective variable for enhanced sampling
+      - Fine-tuning universal machine-learning force fields on DFT datasets through active learning to model amorphous structures.
+      - Started with bulk and slab amorphous iridium oxide, validated by radial distribution functions, simulated electron PDFs, and XRD.
+      - Extending the approach to amorphous–vacuum surfaces and contacts between dissimilar amorphous materials.
+  - title: Information content as a collective variable for enhanced sampling
     period: Mar 2025 – Apr 2026
-    affiliation: "UCLA · PI: Prof. Daniel Schwalbe-Koda"
+    affiliation: "Digital Synthesis Lab, UCLA · Advisor: Prof. Daniel Schwalbe-Koda"
     highlights:
-      - Implemented information entropy as a collective variable for metadynamics, coupling the entropy calculation to LAMMPS through [PySAGES](https://github.com/SSAGESLabs/PySAGES).
-      - Validated the method on organic (alanine dipeptide) and inorganic (copper) model systems, demonstrating escape from metastable states and blind exploration of configuration space.
-      - First-author paper in [_The Journal of Chemical Physics_](https://doi.org/10.1063/5.0355418), selected as an **Editor's Pick**; oral presentation at the 2026 MRS Spring Meeting.
+      - Integrated the information-content (δH) collective variable developed in the group into PySAGES for LAMMPS-based metadynamics.
+      - Showed that this per-atom, system-agnostic collective variable drives rare transitions without prior knowledge of the mechanism across conformational change, nucleation, glass formation, and solid-state phase transformations.
+      - First-author paper in [_The Journal of Chemical Physics_](https://doi.org/10.1063/5.0355418) (Editor's Pick); oral presentation at the 2026 MRS Spring Meeting.
       - "Code: [digital-synthesis-lab/dH-MetaD](https://github.com/digital-synthesis-lab/dH-MetaD)."
   - title: 3D U-Net for atomic structure denoising
     period: Jan 2025 – Mar 2025
-    affiliation: "UCLA · PI: Prof. Daniel Schwalbe-Koda"
+    affiliation: "Digital Synthesis Lab, UCLA · Advisor: Prof. Daniel Schwalbe-Koda"
     highlights:
-      - Adapted the conventional U-Net architecture to three dimensions and trained it on an atomic density field dataset to elucidate crystalline atomic structures.
-      - Benchmarked the denoising results across trained models to select the one with the lowest reconstruction error.
+      - Extended the U-Net architecture to 3D and trained it on atomic density fields to denoise volumetric images of crystal structures.
+      - Benchmarked models by reconstruction error and recovered common crystalline lattices, showing promise for denoising atomic electron tomography data.
       - "Code: [XiangruiLi-Ray/3DUnet](https://github.com/XiangruiLi-Ray/3DUnet)."
-  - title: Automated pipeline for copolymer design
+  - title: Autopoly, automated polymer modeling
     period: Jun 2024 – Dec 2024
-    affiliation: "UCLA · PI: Prof. Daniel Schwalbe-Koda"
+    affiliation: "Digital Synthesis Lab, UCLA · Advisor: Prof. Daniel Schwalbe-Koda"
     highlights:
-      - Developed [Autopoly](https://github.com/XiangruiLi-Ray/autopoly), a package that automates the initial modeling of polymer systems and produces structures ready for downstream simulation.
-      - Supports multiple polymer types (homopolymer, copolymer, block copolymer, and random copolymer) in different initial phases (gas, condensed, and crystalline).
-      - Applied the package in a case study of the crystalline phase of the PVDF-TrFE copolymer for the electrocaloric effect.
-      - Presented the work as a poster at the APS Global Physics Summit 2025 (Anaheim, CA).
+      - Developed [Autopoly](https://github.com/XiangruiLi-Ray/autopoly), a Python package that integrates existing molecular-modeling tools to build simulation-ready homopolymers and random and block copolymers from SMILES strings in gas, condensed, and crystalline phases.
+      - Applied it to crystalline PVDF-TrFE to study its electrocaloric response under electric fields.
+      - Presented as a poster at the APS Global Physics Summit 2025 (Anaheim, CA).
 undergraduate:
-  - title: Strengthened recyclable elastomer
+  - title: Recyclable elastomers
     period: Aug 2022 – May 2023
-    affiliation: "CUHK-Shenzhen · PI: Dr. Xiaoqing Ming"
+    affiliation: "Advanced Materials Lab, CUHK-Shenzhen · Advisor: Dr. Xiaoqing Ming"
     highlights:
-      - Synthesized poly(MA-co-IBA) elastomers at varying feed ratios and identified an IBA:MA ratio of 2:8 as optimal for Young's modulus and fracture properties.
-      - Characterized mechanical behavior (cyclic stretching, strain-rate dependence), thermal stability (DSC, T<sub>g</sub>), and chemical recyclability.
-      - Analyzed FTIR spectra across polymerization stages, showing that cross-linking is largely complete within the first 10 minutes.
-  - title: Anti-swelling ionic conductor hydrogel
+      - Synthesized poly(MA-co-IBA) elastomers across feed ratios, identifying IBA:MA = 2:8 as the best balance of stiffness and fracture resistance while remaining recyclable by dissolution in organic solvents.
+      - Characterized mechanical behavior by tensile, cyclic, and strain-rate tests; thermal properties by DSC and TGA; and cross-linking progress by FTIR across synthesis stages.
+  - title: Ionic-conductor hydrogels
     period: Dec 2021 – Jun 2022
-    affiliation: "CUHK-Shenzhen · PI: Prof. Qi Zhang and Dr. Xiaoqing Ming"
+    affiliation: "Advanced Materials Lab, CUHK-Shenzhen · Advisors: Dr. Xiaoqing Ming, Prof. Qi Zhang"
     highlights:
-      - Synthesized AA/VBIBr polyampholyte hydrogels at varying monomer ratios to optimize ionic conductivity, swelling resistance, and mechanical performance.
-      - Characterized swelling behavior, ionic conductivity, thermal stability (T<sub>g</sub>), gel content, and mechanical properties (Young's modulus, toughness).
-      - Evaluated strain-sensing performance by tracking resistance changes during human joint motion with an electrochemical workstation.
+      - Tuned the AA/VBIBr ratio of polyampholyte hydrogels so that ionic complexation suppresses swelling while preserving conductivity and toughness, enabling underwater strain sensors that track human joint motion.
+      - Measured swelling ratio, gel content, ionic conductivity, and strain-sensing response with an electrochemical workstation.
       - Co-authored a peer-reviewed article in [_Chemical Engineering Journal_](https://doi.org/10.1016/j.cej.2023.142439).

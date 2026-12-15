@@ -5,3 +5,10 @@
 "Chem. Eng. J.":
   url: https://www.sciencedirect.com/journal/chemical-engineering-journal
   color: "#e9711c"
+
+"MATEC":
+  url: https://www.matec-conferences.org/
+  color: "#2a7a3b"
+
+"In prep.":
+  color: "#6c757d"

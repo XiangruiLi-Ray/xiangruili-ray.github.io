@@ -33,6 +33,7 @@ graduate:
   - title: Autopoly, automated polymer modeling
     period: Jun 2024 – Dec 2024
     affiliation: "Digital Synthesis Lab, UCLA · Advisor: Prof. Daniel Schwalbe-Koda"
+    image: autopoly.png
     highlights:
       - Developed [Autopoly](https://github.com/XiangruiLi-Ray/autopoly), a Python package that integrates existing molecular-modeling tools to build simulation-ready homopolymers and random and block copolymers from SMILES strings in gas, condensed, and crystalline phases.
       - Applied it to crystalline PVDF-TrFE to study its electrocaloric response under electric fields.

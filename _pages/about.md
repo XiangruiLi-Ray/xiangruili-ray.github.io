@@ -34,7 +34,7 @@ interests also include machine learning interatomic potentials and generative mo
 amorphous materials.
 
 > **I am looking for research internships** in atomistic simulation, enhanced sampling, and machine-learning force fields for
-> materials development. You can reach me at [xiangruili0307@ucla.edu](mailto:xiangruili0307@ucla.edu), and my CV is
+> materials development. My contact email is [xiangruili0307@ucla.edu](mailto:xiangruili0307@ucla.edu), and my CV is
 > available [here]({{ '/cv/' | relative_url }}).
 
 My recent work shows that **information content** (information entropy) is a general-purpose collective variable for

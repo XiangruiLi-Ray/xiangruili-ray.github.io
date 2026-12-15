@@ -26,7 +26,7 @@ nav_order: 3
 {% endfor %}</ul>
 </div>
 <div style="flex: 0 0 auto; margin-left: 1.25rem;">
-<img src="{{ '/assets/img/projects/' | append: project.image | relative_url }}" alt="{{ project.title }}" class="rounded" style="display: block; width: auto; height: auto; max-height: 170px; max-width: 300px;" loading="lazy">
+<img src="{{ '/assets/img/projects/' | append: project.image | relative_url }}" alt="{{ project.title }}" class="rounded" style="display: block; width: auto; height: auto; max-height: 170px; max-width: 300px;">
 </div>
 </div>
 {% else %}

@@ -2,6 +2,7 @@ graduate:
   - title: Continuous nucleation theory
     period: Jun 2026 – present
     affiliation: "Digital Synthesis Lab, UCLA · Advisor: Prof. Daniel Schwalbe-Koda"
+    image: nucleation.gif
     highlights:
       - Developing a continuous nucleation framework that couples potential energy with information entropy as the order parameter, moving beyond the sharp-interface capillarity approximation of classical nucleation theory.
       - Resolving nuclei and their diffuse interfaces in large-scale MD simulations of crystal nucleation on HPC clusters.
@@ -45,6 +46,7 @@ undergraduate:
   - title: Ionic-conductor hydrogels
     period: Dec 2021 – Jun 2022
     affiliation: "Advanced Materials Lab, CUHK-Shenzhen · Advisors: Dr. Xiaoqing Ming, Prof. Qi Zhang"
+    image: hydrogel.jpg
     highlights:
       - Tuned the AA/VBIBr ratio of polyampholyte hydrogels so that ionic complexation suppresses swelling while preserving conductivity and toughness, enabling underwater strain sensors that track human joint motion.
       - Measured swelling ratio, gel content, ionic conductivity, and strain-sensing response with an electrochemical workstation.

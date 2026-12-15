@@ -25,8 +25,8 @@ nav_order: 3
 {% for item in project.highlights %}<li>{{ item | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
 {% endfor %}</ul>
 </div>
-<div style="flex: 0 0 220px; width: 220px; height: 170px; margin-left: 1.25rem;">
-<img src="{{ '/assets/img/projects/' | append: project.image | relative_url }}" alt="{{ project.title }}" class="rounded" style="width: 100%; height: 100%; object-fit: contain;" loading="lazy">
+<div style="flex: 0 0 auto; margin-left: 1.25rem;">
+<img src="{{ '/assets/img/projects/' | append: project.image | relative_url }}" alt="{{ project.title }}" class="rounded" style="display: block; width: auto; height: auto; max-height: 170px; max-width: 300px;" loading="lazy">
 </div>
 </div>
 {% else %}
